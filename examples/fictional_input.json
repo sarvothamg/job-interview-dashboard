@@ -1,0 +1,25 @@
+{
+  "interviews": [
+    {
+      "topic": "Automation safety",
+      "status": "Practice planned"
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Fictional Platform Engineer",
+      "score": 75,
+      "next_action": "Review posting"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Review automation test",
+      "status": "pending",
+      "priority": 1,
+      "due": "2026-01-15",
+      "minutes": 25
+    }
+  ]
+}
